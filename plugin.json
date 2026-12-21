@@ -1,7 +1,7 @@
 {
     "name": "NeorMenuCustomizer",
     "description": "Customize Matomo Reporting Menu: hide rarely used items and reorder categories and reports via a visual Drag-and-Drop manager.",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "license": "GPL v3+",
     "keywords": [
         "menu",
@@ -10,7 +10,7 @@
         "admin"
     ],
     "require": {
-        "piwik": ">=5.0.0,<6.0.0",
+        "piwik": ">=5.0.0,<7.0.0",
         "php": ">=8.1.0"
     },
     "authors": [

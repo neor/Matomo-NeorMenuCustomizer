@@ -1,11 +1,11 @@
 # NeorMenuCustomizer
 
-[![Latest Version](https://img.shields.io/badge/version-1.0.0-blue.svg)](CHANGELOG.md)
-[![Matomo Version](https://img.shields.io/badge/matomo-5.x-orange.svg)](https://matomo.org)
+[![Latest Version](https://img.shields.io/badge/version-1.0.1-blue.svg)](CHANGELOG.md)
+[![Matomo Version](https://img.shields.io/badge/matomo-5.x%20%7C%206.x-orange.svg)](https://matomo.org)
 [![PHP Version](https://img.shields.io/badge/php-%3E%3D%208.1-777bb4.svg)](https://php.net)
 [![License: GPL v3+](https://img.shields.io/badge/license-GPL--3.0--or--later-green.svg)](LICENSE)
 
-A Matomo 5 plugin that lets SuperUsers reorder and hide categories and reports in the Reporting Menu (left sidebar) through **Administration → System → Reporting Menu**.
+A plugin for Matomo 5 and 6 that lets SuperUsers reorder and hide categories and reports in the Reporting Menu (left sidebar) through **Administration → System → Reporting Menu**.
 
 ![Matomo reporting menu before and after customization with NeorMenuCustomizer](screenshots/menu-before-after.png)
 
@@ -25,7 +25,7 @@ Menu visibility is a navigation preference. Hiding an item does not revoke acces
 
 ## Requirements
 
-- **Matomo**: `>= 5.0.0, < 6.0.0`
+- **Matomo**: `>= 5.0.0, < 7.0.0`
 - **PHP**: `>= 8.1.0`
 - **Administration**: SuperUser access to manage the menu configuration.
 
